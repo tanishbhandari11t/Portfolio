@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="110" viewBox="0 0 900 110">
+  <rect width="900" height="110" fill="#0b0d10"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <g transform="translate(112.5,0)">
+      <text y="42" fill="#e8ecef" font-size="28" font-weight="300">2,500+</text>
+      <text y="72" fill="#8b949e" font-size="12" letter-spacing="2">AGENTEVAL DOWNLOADS</text>
+      <animateTransform attributeName="transform" type="translate" values="112.5,8;112.5,0;112.5,8" dur="4s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(337.5,0)">
+      <text y="42" fill="#e8ecef" font-size="28" font-weight="300">1,000+</text>
+      <text y="72" fill="#8b949e" font-size="12" letter-spacing="2">RUNIT DOWNLOADS</text>
+      <animateTransform attributeName="transform" type="translate" values="337.5,0;337.5,8;337.5,0" dur="4.4s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(562.5,0)">
+      <text y="42" fill="#e8ecef" font-size="28" font-weight="300">2×</text>
+      <text y="72" fill="#8b949e" font-size="12" letter-spacing="2">HACKATHON 1ST</text>
+      <animateTransform attributeName="transform" type="translate" values="562.5,8;562.5,0;562.5,8" dur="3.8s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(787.5,0)">
+      <text y="42" fill="#e8ecef" font-size="28" font-weight="300">IIT-M</text>
+      <text y="72" fill="#8b949e" font-size="12" letter-spacing="2">DATA SCIENCE</text>
+      <animateTransform attributeName="transform" type="translate" values="787.5,0;787.5,8;787.5,0" dur="5s" repeatCount="indefinite"/>
+    </g>
+  </g>
+  <line x1="225" y1="28" x2="225" y2="82" stroke="#e8ecef" stroke-opacity="0.12"/>
+  <line x1="450" y1="28" x2="450" y2="82" stroke="#e8ecef" stroke-opacity="0.12"/>
+  <line x1="675" y1="28" x2="675" y2="82" stroke="#e8ecef" stroke-opacity="0.12"/>
+</svg>

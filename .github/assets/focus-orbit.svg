@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="160" viewBox="0 0 900 160">
+  <rect width="900" height="160" fill="#0b0d10"/>
+  <circle cx="450" cy="80" r="46" fill="none" stroke="#e8ecef" stroke-opacity="0.15" stroke-width="1"/>
+  <circle cx="450" cy="80" r="70" fill="none" stroke="#e8ecef" stroke-opacity="0.08" stroke-width="1">
+    <animate attributeName="r" values="66;74;66" dur="5s" repeatCount="indefinite"/>
+  </circle>
+  <text x="450" y="86" text-anchor="middle" fill="#e8ecef" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13" letter-spacing="3">FOCUS</text>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="12" fill="#e8ecef">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 450 80" to="360 450 80" dur="18s" repeatCount="indefinite"/>
+      <rect x="404" y="4" width="92" height="26" rx="4" fill="#151a20" stroke="#e8ecef" stroke-opacity="0.25"/>
+      <text x="450" y="21" text-anchor="middle">LLM AGENTS</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="90 450 80" to="450 450 80" dur="18s" repeatCount="indefinite"/>
+      <rect x="400" y="4" width="100" height="26" rx="4" fill="#151a20" stroke="#e8ecef" stroke-opacity="0.25"/>
+      <text x="450" y="21" text-anchor="middle">EVALUATION</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="180 450 80" to="540 450 80" dur="18s" repeatCount="indefinite"/>
+      <rect x="418" y="4" width="64" height="26" rx="4" fill="#151a20" stroke="#e8ecef" stroke-opacity="0.25"/>
+      <text x="450" y="21" text-anchor="middle">RAG</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="270 450 80" to="630 450 80" dur="18s" repeatCount="indefinite"/>
+      <rect x="404" y="4" width="92" height="26" rx="4" fill="#151a20" stroke="#e8ecef" stroke-opacity="0.25"/>
+      <text x="450" y="21" text-anchor="middle">DEV TOOLS</text>
+    </g>
+  </g>
+</svg>
