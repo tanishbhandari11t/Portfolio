@@ -1,0 +1,9 @@
+.git
+.github
+.gitignore
+*.md
+LICENSE
+scripts
+serve.py
+portfolio.config.json
+AI_PROMPT.md
