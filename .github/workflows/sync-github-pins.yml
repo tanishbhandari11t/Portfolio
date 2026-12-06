@@ -2,20 +2,24 @@ name: Sync GitHub pins
 
 on:
   schedule:
-    # Twice daily — pinning a repo has no webhook, so we poll.
+    # Pinning has no webhook — poll twice daily (05:00 & 17:00 UTC).
     - cron: "0 5,17 * * *"
-  workflow_dispatch:
+  workflow_dispatch: # Manual: Actions → Sync GitHub pins → Run workflow
 
 permissions:
   contents: write
 
+concurrency:
+  group: sync-github-pins
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
-    # Avoid re-entry when this workflow pushes its own commit.
-    if: github.actor != 'github-actions[bot]'
     steps:
       - uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
 
       - uses: actions/setup-node@v4
         with:
@@ -26,7 +30,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: node scripts/sync-github-pins.mjs
 
-      - name: Commit if pins changed
+      - name: Commit and push if pins changed
         run: |
           if git diff --quiet -- portfolio.config.json pins.json assets index.html sitemap.xml robots.txt favicon.svg projects/logo.svg; then
             echo "No pin changes"
