@@ -1,0 +1,95 @@
+{
+  "listing": [
+    {
+      "id": "btq",
+      "title": "RunIt",
+      "kind": "TypeScript",
+      "shape": "btq"
+    },
+    {
+      "id": "shield-tower",
+      "title": "Repo-Repair",
+      "kind": "Python",
+      "shape": "shieldTower"
+    },
+    {
+      "id": "bynar",
+      "title": "CodeAtlas",
+      "kind": "TypeScript",
+      "shape": "bynar"
+    },
+    {
+      "id": "map",
+      "title": "AGENTEVAL",
+      "kind": "Python",
+      "shape": "map"
+    }
+  ],
+  "details": {
+    "btq": {
+      "headline": "VS Code extension that detects frameworks, installs dependencies, and s…",
+      "line": "VS Code extension that detects frameworks, installs dependencies, and starts multi-service apps in order — 1,000+ Open VSX downloads.",
+      "tags": [
+        "TypeScript"
+      ],
+      "captions": [
+        "Launch",
+        "Report"
+      ],
+      "role": "Creator",
+      "year": "TypeScript",
+      "client": "TypeScript",
+      "what": "Project",
+      "live": "https://github.com/tanishbhandari11t/RunIt"
+    },
+    "shield-tower": {
+      "headline": "Deployed URL",
+      "line": "Deployed URL",
+      "tags": [
+        "Python"
+      ],
+      "captions": [
+        "Agents",
+        "Pipeline"
+      ],
+      "role": "Creator",
+      "year": "Python",
+      "client": "Python",
+      "what": "Project",
+      "live": "https://huggingface.co/spaces/Tanish2416/RepoRepair"
+    },
+    "bynar": {
+      "headline": "Developer toolkit for Gymnasium environments — seeded episode fuzzing,…",
+      "line": "Developer toolkit for Gymnasium environments — seeded episode fuzzing, contract checks, non-determinism detection, and policy inspection for PPO, DQN, A2C, and more.",
+      "tags": [
+        "TypeScript"
+      ],
+      "captions": [
+        "Arena",
+        "Fuzz"
+      ],
+      "role": "Creator",
+      "year": "TypeScript",
+      "client": "TypeScript",
+      "what": "Project",
+      "live": "https://github.com/tanishbhandari11t/CodeAtlas"
+    },
+    "map": {
+      "headline": "Open-source framework with trace collection, automated evaluation, regr…",
+      "line": "Open-source framework with trace collection, automated evaluation, regression analysis, and a 100-task benchmark — 2,500+ Open VSX downloads.",
+      "tags": [
+        "Python"
+      ],
+      "captions": [
+        "Traces",
+        "Autopsy"
+      ],
+      "role": "Creator & Maintainer",
+      "year": "Python",
+      "client": "Python",
+      "what": "Project",
+      "live": "https://github.com/tanishbhandari11t/AGENTEVAL"
+    }
+  },
+  "syncedAt": "2026-12-06T12:57:06.878Z"
+}

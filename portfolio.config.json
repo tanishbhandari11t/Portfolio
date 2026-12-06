@@ -1,0 +1,129 @@
+{
+  "github": {
+    "username": "tanishbhandari11t",
+    "livePins": true,
+    "lastSyncedAt": "2026-12-06T12:57:06.878Z"
+  },
+  "identity": {
+    "name": "Tanish Bhandari",
+    "roleTitle": "AI Engineer",
+    "domain": "tanishbhandari.dev",
+    "location": "India",
+    "timezone": "Asia/Kolkata"
+  },
+  "about": {
+    "headline": "LLM agents, evaluation, and RAG systems.",
+    "intro": "Find me on GitHub or LinkedIn — open to AI engineering internships.",
+    "bio": [
+      "AI engineering undergraduate building open-source infrastructure for LLM agents, automated evaluation, retrieval, and developer tooling.",
+      "Creator of AgentEval (2,500+ Open VSX downloads), RepoRepair (multi-agent issue-to-PR system), and RLForge (RL environment toolkit). Seeking AI engineering, agent infrastructure, and ML engineering internships."
+    ],
+    "availability": "Open to AI engineering internships · Remote & relocation",
+    "contactLabel": "Email",
+    "contactValue": "tanishwork33@gmail.com",
+    "links": [
+      [
+        "GitHub",
+        "https://github.com/tanishbhandari11t"
+      ],
+      [
+        "LinkedIn",
+        "https://www.linkedin.com/in/tanish-bhandari-722685379"
+      ]
+    ],
+    "scope": [
+      "LLM Agents",
+      "Evaluation",
+      "RAG",
+      "Dev Tools"
+    ],
+    "blocks": [
+      [
+        "Stack",
+        [
+          "Python",
+          "TypeScript",
+          "LangGraph",
+          "ChromaDB",
+          "React",
+          "Docker"
+        ]
+      ],
+      [
+        "Focus",
+        [
+          "Multi-Agent Systems",
+          "LLM Evaluation",
+          "RAG",
+          "VS Code Extensions"
+        ]
+      ]
+    ]
+  },
+  "projects": [
+    {
+      "slot": "btq",
+      "title": "RunIt",
+      "kind": "TypeScript",
+      "headline": "VS Code extension that detects frameworks, installs dependencies, and s…",
+      "desc": "VS Code extension that detects frameworks, installs dependencies, and starts multi-service apps in order — 1,000+ Open VSX downloads.",
+      "role": "Creator",
+      "tags": [
+        "TypeScript"
+      ],
+      "captions": [
+        "Launch",
+        "Report"
+      ],
+      "url": "https://github.com/tanishbhandari11t/RunIt"
+    },
+    {
+      "slot": "shield-tower",
+      "title": "Repo-Repair",
+      "kind": "Python",
+      "headline": "Deployed URL",
+      "desc": "Deployed URL",
+      "role": "Creator",
+      "tags": [
+        "Python"
+      ],
+      "captions": [
+        "Agents",
+        "Pipeline"
+      ],
+      "url": "https://huggingface.co/spaces/Tanish2416/RepoRepair"
+    },
+    {
+      "slot": "bynar",
+      "title": "CodeAtlas",
+      "kind": "TypeScript",
+      "headline": "Developer toolkit for Gymnasium environments — seeded episode fuzzing,…",
+      "desc": "Developer toolkit for Gymnasium environments — seeded episode fuzzing, contract checks, non-determinism detection, and policy inspection for PPO, DQN, A2C, and more.",
+      "role": "Creator",
+      "tags": [
+        "TypeScript"
+      ],
+      "captions": [
+        "Arena",
+        "Fuzz"
+      ],
+      "url": "https://github.com/tanishbhandari11t/CodeAtlas"
+    },
+    {
+      "slot": "map",
+      "title": "AGENTEVAL",
+      "kind": "Python",
+      "headline": "Open-source framework with trace collection, automated evaluation, regr…",
+      "desc": "Open-source framework with trace collection, automated evaluation, regression analysis, and a 100-task benchmark — 2,500+ Open VSX downloads.",
+      "role": "Creator & Maintainer",
+      "tags": [
+        "Python"
+      ],
+      "captions": [
+        "Traces",
+        "Autopsy"
+      ],
+      "url": "https://github.com/tanishbhandari11t/AGENTEVAL"
+    }
+  ]
+}
