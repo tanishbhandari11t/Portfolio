@@ -28,12 +28,12 @@ jobs:
 
       - name: Commit if pins changed
         run: |
-          if git diff --quiet -- portfolio.config.json pins.json assets index.html sitemap.xml robots.txt favicon.svg "projects/Bynar logo.svg"; then
+          if git diff --quiet -- portfolio.config.json pins.json assets index.html sitemap.xml robots.txt favicon.svg projects/logo.svg; then
             echo "No pin changes"
             exit 0
           fi
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add portfolio.config.json pins.json assets index.html sitemap.xml robots.txt favicon.svg "projects/Bynar logo.svg" || true
+          git config user.name "Tanish Bhandari"
+          git config user.email "tanishbhandari11t@gmail.com"
+          git add portfolio.config.json pins.json assets index.html sitemap.xml robots.txt favicon.svg projects/logo.svg || true
           git commit -m "chore: sync GitHub pinned projects"
           git push
